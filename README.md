@@ -1,5 +1,7 @@
 # Rapid post-drought canopy greening conceals persistent streamflow and groundwater deficits across global river basins
 
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.26151701.svg)](https://doi.org/10.5281/zenodo.26151701)
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.26151744.svg)](https://doi.org/10.5281/zenodo.26151744)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](environment.yml)
 
@@ -91,7 +93,7 @@ All primary observational and climate-model archives analysed in this study are 
 - **U.S. Drought Monitor county series:** https://droughtmonitor.unl.edu/DmData/DataDownload.aspx
 - **Pangeo CMIP6 cloud archive:** https://storage.googleapis.com/cmip6/pangeo-cmip6.csv
 
-Source Data underlying Figs. 1-6 and Extended Data Figs. 1-8 are provided in `Source_Data.xlsx`.
+Processed basin-level recovery ledgers and `Source_Data.xlsx` are permanently archived at Zenodo (https://doi.org/10.5281/zenodo.26151744), paired with the archived code release (https://doi.org/10.5281/zenodo.26151701).
 
 ---
 
