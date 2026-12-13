@@ -1,0 +1,25 @@
+name: global-green-blue-rewetting
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - scipy>=1.12
+  - pandas>=2.2
+  - xarray>=2024.2
+  - netcdf4>=1.6
+  - patsy>=0.5.6
+  - statsmodels>=0.14
+  - geopandas>=0.14
+  - shapely>=2.0
+  - cartopy>=0.22
+  - matplotlib>=3.8
+  - fsspec>=2024.2
+  - aiohttp>=3.9
+  - zarr>=2.17
+  - requests>=2.31
+  - openpyxl>=3.1
+  - pymupdf>=1.24
+  - pip
+  - pip:
+      - earthengine-api>=0.1.390
